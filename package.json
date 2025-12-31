@@ -1,0 +1,13 @@
+{
+  "name": "retail-store-database",
+  "version": "1.0.0",
+  "description": "Database tasks for retail store",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.6.5"
+  }
+}
+
